@@ -8,7 +8,7 @@
 I’m Efe, the maker of [Shazeus](https://www.shazeus.com). I’m building a free-to-browse catalogue for people using Claude Code, Codex, Cursor and other coding agents and an [Agent Harness](https://github.com/shazeus/Shazeuscode) for using agents more efficiently.
 
 
-- **676 skills**, organised by the task you want to do.
+- **697 skills**, organised by the task you want to do.
 - Publisher repositories, pinned GitHub revisions, license links and installation commands.
 - English and Turkish descriptions, plus prompts, developer tools and design references.
 
